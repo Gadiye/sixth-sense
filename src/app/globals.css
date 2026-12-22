@@ -1,13 +1,16 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@font-face {
-  font-family: 'DrippyFont';
-  src: url('/fonts/drippy.woff2') format('woff2');
-}
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
 
 @layer base {
+  /* Preserve Tailwind v3's default border color after the v4 upgrade. */
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: #e5e7eb;
+  }
+
   :root {
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
@@ -81,39 +84,31 @@
 }
 
 .neon-text {
-  font-family: 'DrippyFont', sans-serif;
+  font-family: var(--font-brand), cursive;
   color: #fff;
-  text-shadow: 0 0 7px #fff,
-               0 0 10px #fff,
-               0 0 21px #fff,
-               0 0 42px #fff,
-               0 0 82px #fff,
-               0 0 92px #fff,
-               0 0 102px #fff,
-               0 0 151px #fff;
-  animation: pulsate 1.5s infinite alternate;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 3px rgba(255, 255, 255, 0.9),
+               0 0 12px rgba(255, 255, 255, 0.5),
+               0 0 28px rgba(255, 255, 255, 0.25);
+  animation: pulsate 2.6s ease-in-out infinite alternate;
 }
 
 @keyframes pulsate {
+  0% {
+    text-shadow: 0 0 2px rgba(255, 255, 255, 0.9),
+                 0 0 10px rgba(255, 255, 255, 0.45),
+                 0 0 22px rgba(255, 255, 255, 0.2);
+  }
   100% {
     text-shadow: 0 0 4px #fff,
-                 0 0 11px #fff,
-                 0 0 19px #fff,
-                 0 0 40px #fff,
-                 0 0 80px #fff,
-                 0 0 90px #fff,
-                 0 0 100px #fff,
-                 0 0 150px #fff;
+                 0 0 18px rgba(255, 255, 255, 0.55),
+                 0 0 38px rgba(255, 255, 255, 0.3);
   }
-  0% {
-    text-shadow: 0 0 2px #fff,
-                 0 0 8px #fff,
-                 0 0 12px #fff,
-                 0 0 20px #fff,
-                 0 0 40px #fff,
-                 0 0 45px #fff,
-                 0 0 50px #fff,
-                 0 0 75px #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-text {
+    animation: none;
   }
 }
 

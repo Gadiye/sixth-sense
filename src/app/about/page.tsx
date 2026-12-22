@@ -16,7 +16,7 @@ export default function AboutPage() {
             </p>
             
             <p>
-              Our designs are more than just clothing – they're a statement of individuality 
+              Our designs are more than just clothing – they&apos;re a statement of individuality 
               and self-expression. Each piece is carefully crafted to blend contemporary 
               street style with premium quality materials.
             </p>
@@ -31,15 +31,15 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             <div className="text-center space-y-2">
-              <h3 className="font-bold text-xl">Quality First</h3>
+              <h3 className="font-display text-2xl uppercase tracking-wide">Quality First</h3>
               <p className="text-muted-foreground">Premium materials and expert craftsmanship</p>
             </div>
             <div className="text-center space-y-2">
-              <h3 className="font-bold text-xl">Authentic Design</h3>
+              <h3 className="font-display text-2xl uppercase tracking-wide">Authentic Design</h3>
               <p className="text-muted-foreground">True to streetwear culture and heritage</p>
             </div>
             <div className="text-center space-y-2">
-              <h3 className="font-bold text-xl">Community Driven</h3>
+              <h3 className="font-display text-2xl uppercase tracking-wide">Community Driven</h3>
               <p className="text-muted-foreground">Created for and by the culture</p>
             </div>
           </div>

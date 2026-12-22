@@ -10,7 +10,7 @@ import {
 import { Input } from "@/app/components/ui/input"
 import { Label } from "@/app/components/ui/label"
 import { Textarea } from "@/app/components/ui/textarea"
-import { Instagram } from 'lucide-react'
+import { InstagramIcon } from "@/app/components/icons"
 import Link from "next/link"
 
 export default function ContactPage() {
@@ -22,15 +22,15 @@ export default function ContactPage() {
           <div className="text-center space-y-2">
             <h1 className="neon-text text-4xl sm:text-5xl">Get In Touch</h1>
             <p className="text-muted-foreground">
-              Have a question? We'd love to hear from you.
+              Have a question? We&apos;d love to hear from you.
             </p>
           </div>
 
           <Card>
             <CardHeader>
-              <CardTitle>Send us a message</CardTitle>
+              <CardTitle className="font-display text-2xl uppercase tracking-wide">Send us a message</CardTitle>
               <CardDescription>
-                Fill out the form below and we'll get back to you as soon as possible.
+                Fill out the form below and we&apos;ll get back to you as soon as possible.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -57,7 +57,7 @@ export default function ContactPage() {
                     placeholder="Enter your message"
                   />
                 </div>
-                <Button className="w-full" size="lg" type="submit">
+                <Button className="font-display w-full text-lg uppercase tracking-[0.12em]" size="lg" type="submit">
                   Send Message
                 </Button>
               </form>
@@ -65,7 +65,7 @@ export default function ContactPage() {
           </Card>
 
           <div className="text-center space-y-4">
-            <h2 className="text-xl font-semibold">Follow us on social media</h2>
+            <h2 className="font-display text-2xl uppercase tracking-wide">Follow us on social media</h2>
             <div className="flex justify-center">
               <Button variant="ghost" size="lg" asChild>
                 <Link
@@ -74,7 +74,7 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
                 >
-                  <Instagram className="h-5 w-5" />
+                  <InstagramIcon className="h-5 w-5" />
                   @sixthsense
                 </Link>
               </Button>

@@ -32,10 +32,59 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
 
+# local admin data store
+/data/store.json
+/data/*.tmp
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+public/clothing_images/piece-01.jpeg
+public/clothing_images/piece-02.jpeg
+public/clothing_images/piece-03.jpeg
+public/clothing_images/piece-04.jpeg
+public/clothing_images/piece-05.jpeg
+public/clothing_images/piece-06.jpeg
+public/clothing_images/piece-07.jpeg
+public/clothing_images/piece-08.jpeg
+public/clothing_images/piece-09.jpeg
+public/clothing_images/piece-10.jpeg
+public/clothing_images/piece-11.jpeg
+public/clothing_images/piece-12.jpeg
+public/clothing_images/piece-13.jpeg
+public/clothing_images/piece-14.jpeg
+public/clothing_images/piece-15.jpeg
+public/clothing_images/piece-16.jpeg
+public/clothing_images/piece-17.jpeg
+public/clothing_images/piece-20.jpeg
+public/clothing_images/piece-19.jpeg
+public/clothing_images/piece-18.jpeg
+public/clothing_images/piece-13.jpeg
+public/clothing_images/piece-15.jpeg
+public/clothing_images/piece-17.jpeg
+clothing_images/WhatsApp Image 2026-12-10 at 11.12.16 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-10 at 11.12.15 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-10 at 11.12.15 AM (2).jpeg
+clothing_images/WhatsApp Image 2026-12-10 at 11.12.15 AM (1).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.05 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.04 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.04 AM (3).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.04 AM (2).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.04 AM (1).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.03 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.03 AM (2).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.03 AM (1).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.02 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.02 AM (3).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.02 AM (2).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.02 AM (1).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.01 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.01 AM (2).jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.56.58 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.56.59 AM.jpeg
+clothing_images/WhatsApp Image 2026-12-07 at 11.57.01 AM (1).jpeg
