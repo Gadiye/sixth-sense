@@ -10,7 +10,7 @@ export default async function CartPage() {
   return (
     <div className="min-h-screen">
       <SiteHeader />
-      <main className="container py-8 sm:py-12">
+      <main className="site-container py-8 sm:py-12">
         <div className="mb-8 space-y-2">
           <h1 className="font-display text-4xl uppercase tracking-[0.08em] text-white sm:text-6xl">
             Your cart

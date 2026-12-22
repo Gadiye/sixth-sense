@@ -4,7 +4,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen">
       <SiteHeader />
-      <main className="container py-12">
+      <main className="site-container py-12">
         <div className="max-w-3xl mx-auto space-y-8">
           <h1 className="neon-text text-4xl sm:text-5xl text-center mb-8">About Us</h1>
           

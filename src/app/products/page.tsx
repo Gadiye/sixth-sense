@@ -13,9 +13,9 @@ export default async function ProductsPage() {
   return (
     <div className="min-h-screen">
       <SiteHeader />
-      <main className="container py-8">
+      <main className="site-container py-6 sm:py-8">
         <div className="mb-8 space-y-1">
-          <h1 className="font-display text-4xl uppercase tracking-[0.08em] sm:text-6xl">Latest Drops</h1>
+          <h1 className="font-display text-3xl uppercase tracking-[0.08em] sm:text-5xl lg:text-6xl">Latest Drops</h1>
           <p className="text-sm text-muted-foreground">
             {products.length} {products.length === 1 ? "piece" : "pieces"} available
             now.
@@ -30,7 +30,7 @@ export default async function ProductsPage() {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+          <div className="products-grid">
             {products.map((product) => (
               <ProductCard
                 key={product.id}

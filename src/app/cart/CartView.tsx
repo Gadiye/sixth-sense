@@ -342,8 +342,8 @@ export function CartView({ whatsappReady }: { whatsappReady: boolean }) {
                   }}
                   className={
                     deliveryMethod === option.id
-                      ? "rounded-md border border-white bg-white px-2.5 py-2 text-xs font-medium text-black"
-                      : "rounded-md border border-white/15 bg-black/40 px-2.5 py-2 text-xs font-medium text-zinc-300 hover:border-white/40"
+                      ? "min-w-0 rounded-md border border-white bg-white px-1.5 py-2 text-[11px] font-medium leading-tight text-black sm:px-2.5 sm:text-xs"
+                      : "min-w-0 rounded-md border border-white/15 bg-black/40 px-1.5 py-2 text-[11px] font-medium leading-tight text-zinc-300 hover:border-white/40 sm:px-2.5 sm:text-xs"
                   }
                 >
                   {option.label}

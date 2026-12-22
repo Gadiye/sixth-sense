@@ -17,7 +17,7 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen">
       <SiteHeader />
-      <main className="container py-12">
+      <main className="site-container py-12">
         <div className="max-w-2xl mx-auto space-y-8">
           <div className="text-center space-y-2">
             <h1 className="neon-text text-4xl sm:text-5xl">Get In Touch</h1>

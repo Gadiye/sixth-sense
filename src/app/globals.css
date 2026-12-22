@@ -74,6 +74,40 @@
   }
 }
  
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+@layer components {
+  .site-container {
+    width: 100%;
+    max-width: 1800px;
+    margin-inline: auto;
+    padding-inline: clamp(0.75rem, 2vw, 2rem);
+    box-sizing: border-box;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(min(100%, 280px), 1fr)
+    );
+    gap: 1.25rem;
+    width: 100%;
+  }
+
+  @media (max-width: 600px) {
+    .products-grid {
+      gap: 0.75rem;
+    }
+  }
+}
+
 @layer utilities {
   
     .border-border {
