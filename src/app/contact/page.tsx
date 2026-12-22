@@ -69,7 +69,7 @@ export default function ContactPage() {
             <div className="flex justify-center">
               <Button variant="ghost" size="lg" asChild>
                 <Link
-                  href="https://instagram.com/sixthsense"
+                  href="https://www.instagram.com/sixth_sense254"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
