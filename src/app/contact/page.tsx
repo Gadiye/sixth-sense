@@ -75,7 +75,7 @@ export default function ContactPage() {
                   className="flex items-center gap-2"
                 >
                   <InstagramIcon className="h-5 w-5" />
-                  @sixthsense
+                  @sixth_sense254
                 </Link>
               </Button>
             </div>
